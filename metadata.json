@@ -1,0 +1,8 @@
+{
+  "name": "SafeBit-Final",
+  "description": "A smart food safety application that uses Gemini AI to analyze food labels and fresh items for allergens, additives, and freshness indicators.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
